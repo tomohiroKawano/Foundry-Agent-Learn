@@ -1,0 +1,25 @@
+{
+  "name": "agent-learn",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "notool": "npx tsx src/index_Notool.ts",
+    "tool1": "npx tsx src/index_Tool1.ts",
+    "tool2": "npx tsx src/index_Tool2.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@azure/ai-agents": "^1.1.0",
+    "@azure/ai-projects": "^2.0.2",
+    "@azure/identity": "^4.13.1",
+    "dotenv": "^17.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
